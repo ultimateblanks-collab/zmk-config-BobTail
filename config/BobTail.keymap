@@ -103,7 +103,7 @@
         };
 
         hut {
-            bindings = <&kt EQUAL>;
+            bindings = <&kp EQUAL>;
             key-positions = <14 26>;
         };
 
