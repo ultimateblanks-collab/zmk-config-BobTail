@@ -907,10 +907,10 @@
 
         default_layer {
             bindings = <
-&kp Q    &kp W              &kp E                 &kp R              &kp T                                                         &kp Y                &kp U           &kp I           &MOL 6 O       &hiUS
-&kp A    &L_HRM LEFT_ALT S  &L_HRM LCTRL D        &L_HRM LSHFT F     &L_HRM LWIN G        &none           &none                    &R_HRM LWIN H        &R_HRM LSHFT J  &R_HRM LCTRL K  &R_HRM LALT L  &kp P
-&kp Z    &kp X              &kp C                 &kp V              &kp B                &none           &none                    &kp N                &kp M           &comDQANP       &periSQ        &slPL
-&evalue  &none              &THUMB_MO_R 3 ESCAPE  &THUMB_MO_L 2 TAB  &THUMB_MO_L 5 ENTER  &kp DELETE      &THUMB_MO_R 1 BACKSPACE  &THUMB_MO_R 4 SPACE                                                 &carte
+&kp Q    &kp W              &kp E                 &kp R                &kp T                                                       &kp Y                &kp U           &kp I           &MOL 6 O       &kp P
+&kp A    &L_HRM LEFT_ALT S  &L_HRM LCTRL D        &L_HRM LSHFT F       &L_HRM LWIN G      &none           &none                    &R_HRM LWIN H        &R_HRM LSHFT J  &R_HRM LCTRL K  &R_HRM LALT L  &hiUS
+&kp Z    &kp X              &kp C                 &kp V                &kp B              &none           &none                    &kp N                &kp M           &comDQANP       &periSQ        &slPL
+&evalue  &none              &THUMB_MO_R 3 ESCAPE  &THUMB_MO_L 6 SPACE  &THUMB_MO_L 2 TAB  &kp DELETE      &THUMB_MO_R 1 BACKSPACE  &THUMB_MO_R 4 ENTER                                                 &carte
             >;
 
             sensor-bindings = <&pgupdn>;
@@ -947,10 +947,10 @@
 
         Num {
             bindings = <
-&plus   &kp MINUS  &aster  &kp SLASH  &eql                         &kp EQUAL  &percent  &none   &none   &none
-&kp N1  &kp N2     &kp N3  &kp N4     &kp N5     &none      &none  &kp N6     &kp N7    &kp N8  &kp N9  &kp N0
-&none   &none      &none   &none      &none      &none      &none  &none      &none     &none   &none   &none
-&none   &none      &none   &kp GRAVE  &sk LSHFT  &caps      &none  &none                                &none
+&kp PAUSE_BREAK  &kp F7   &kp F8  &kp F9     &kp F10                      &kp EQUAL  &kp N7  &kp N8  &kp N9  &none
+&altF4           &kp F4   &kp F5  &kp F6     &kp F12    &none      &none  &kp DOT    &kp N4  &kp N5  &kp N6  &kp N0
+&altf11          &kp F11  &kp F2  &kp F3     &altF3     &none      &none  &kp N0     &kp N1  &kp N2  &kp N3  &none
+&none            &none    &none   &kp GRAVE  &sk LSHFT  &caps      &none  &none                              &none
             >;
 
             sensor-bindings = <&encoder_msc_down_up>;
@@ -967,10 +967,10 @@
 
         Function {
             bindings = <
-&none      &ctrlW    &kp HOME   &kp END    &ctrlT                        &mkp MB4  &mkp MB1  &mkp MB2  &none  &mkp MB5
-&mkp MCLK  &mkp MB4  &mkp MB2   &mkp MB1   &mkp MB5  &none      &none    &none     &kp HOME  &kp END   &mo 5  &none
-&ctrlZ     &ctrlX    &ctrlC     &ctrlV     &none     &none      &none    &none     &none     &none     &none  &none
-&altesc    &saltesc  &kp LCTRL  &kp LSHFT  &mo 5     &none      &ctpgup  &ctpgdn                              &none
+&ctpgup   &kp PG_UP      &mkp MB4  &mkp MB5  &ctpgdn                      &ctpgup   &mkp MB4   &mkp MB5   &none         &ctpgdn
+&kp HOME  &kp PAGE_DOWN  &mkp MB2  &mkp MB1  &kp END  &none      &none    &kp HOME  &mkp MB1   &mkp MB2   &mo 5         &kp END
+&ctrlZ    &ctrlX         &ctrlC    &ctrlV    &none    &none      &none    &none     &kp LSHFT  &kp LCTRL  &kp LEFT_ALT  &none
+&altesc   &saltesc       &none     &none     &none    &none      &ctpgup  &ctpgdn                                       &none
             >;
 
             sensor-bindings = <&encoder_msc_down_up>;
