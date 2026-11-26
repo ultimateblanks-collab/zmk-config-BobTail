@@ -47,9 +47,89 @@
             key-positions = <1 11>;
         };
 
-        pl {
-            bindings = <&pl>;
+        muhen {
+            bindings = <&kp INT_MUHENKAN>;
+            key-positions = <13 18>;
+        };
+
+        henkan {
+            bindings = <&kp INT_HENKAN>;
+            key-positions = <12 19>;
+        };
+
+        sk {
+            bindings = <&sk LSHFT>;
+            key-positions = <10 21>;
+        };
+
+        capsword {
+            bindings = <&caps_word>;
+            key-positions = <11 20>;
+        };
+
+        dq {
+            bindings = <&dq>;
+            key-positions = <18 19>;
+        };
+
+        sq {
+            bindings = <&sq>;
+            key-positions = <19 20>;
+        };
+
+        yen {
+            bindings = <&kp INT3>;
+            key-positions = <5 17>;
+        };
+
+        dollar {
+            bindings = <&dollar>;
+            key-positions = <17 29>;
+        };
+
+        percent {
+            bindings = <&percent>;
+            key-positions = <4 14>;
+        };
+
+        exccla {
+            bindings = <&exc>;
+            key-positions = <11 23>;
+        };
+
+        hush {
+            bindings = <&hush>;
+            key-positions = <12 24>;
+        };
+
+        hut {
+            bindings = <&kt EQUAL>;
             key-positions = <14 26>;
+        };
+
+        semi {
+            bindings = <&kp SEMI>;
+            key-positions = <19 31>;
+        };
+
+        coro {
+            bindings = <&kp APOSTROPHE>;
+            key-positions = <20 32>;
+        };
+
+        at {
+            bindings = <&kp LBKT>;
+            key-positions = <13 25>;
+        };
+
+        anp {
+            bindings = <&anp>;
+            key-positions = <18 30>;
+        };
+
+        hanzen {
+            bindings = <&kp GRAVE>;
+            key-positions = <14 17>;
         };
     };
 
@@ -907,10 +987,10 @@
 
         default_layer {
             bindings = <
-&kp Q    &kp W              &kp E                 &kp R                &kp T                                                       &kp Y                &kp U           &kp I           &MOL 6 O       &kp P
-&kp A    &L_HRM LEFT_ALT S  &L_HRM LCTRL D        &L_HRM LSHFT F       &L_HRM LWIN G      &none           &none                    &R_HRM LWIN H        &R_HRM LSHFT J  &R_HRM LCTRL K  &R_HRM LALT L  &hiUS
-&kp Z    &kp X              &kp C                 &kp V                &kp B              &none           &none                    &kp N                &kp M           &comDQANP       &periSQ        &slPL
-&evalue  &none              &THUMB_MO_R 3 ESCAPE  &THUMB_MO_L 6 SPACE  &THUMB_MO_L 2 TAB  &kp DELETE      &THUMB_MO_R 1 BACKSPACE  &THUMB_MO_R 4 ENTER                                                 &carte
+&kp Q    &kp W              &kp E                 &kp R                &kp T                                             &kp Y                &kp U           &kp I           &MOL 6 O       &kp P
+&kp A    &L_HRM LEFT_ALT S  &L_HRM LCTRL D        &L_HRM LSHFT F       &L_HRM LWIN G      &none           &none          &R_HRM LWIN H        &R_HRM LSHFT J  &R_HRM LCTRL K  &R_HRM LALT L  &hiUS
+&kp Z    &kp X              &kp C                 &kp V                &kp B              &none           &none          &kp N                &kp M           &kp COMMA       &kp PERIOD     &slPL
+&evalue  &none              &THUMB_MO_R 3 ESCAPE  &THUMB_MO_L 6 SPACE  &THUMB_MO_L 2 TAB  &kp DELETE      &kp BACKSPACE  &THUMB_MO_R 4 ENTER                                                 &carte
             >;
 
             sensor-bindings = <&pgupdn>;
@@ -927,10 +1007,10 @@
 
         BASIC {
             bindings = <
-&none  &none         &ctrlHOME  &shiftHOME      &none                           &SHIFTctrlTAB       &ctpgup         &kp UP_ARROW    &ctpgdn     &ctrlTAB
-&none  &kp LEFT_ALT  &kp LCTRL  &kp LEFT_SHIFT  &kp LWIN  &none      &none      &kp HOME            &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT   &kp END
-&none  &none         &ctrlEND   &shiftEND       &none     &none      &none      &kp K_CONTEXT_MENU  &ctrlPLUS       &wintab         &ctrlMINUS  &kp PRINTSCREEN
-&none  &none         &none      &none           &none     &none      &kp LCTRL  &kp LEFT_ALT                                                    &none
+&none  &none         &ctrlHOME  &shiftHOME      &none                          &SHIFTctrlTAB       &ctpgup         &kp UP_ARROW    &ctpgdn     &ctrlTAB
+&none  &kp LEFT_ALT  &kp LCTRL  &kp LEFT_SHIFT  &kp LWIN  &none      &none     &kp HOME            &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT   &kp END
+&none  &none         &ctrlEND   &shiftEND       &none     &none      &none     &kp K_CONTEXT_MENU  &ctrlPLUS       &wintab         &ctrlMINUS  &kp PRINTSCREEN
+&none  &none         &none      &none           &none     &none      &saltesc  &altesc                                                         &none
             >;
 
             sensor-bindings = <&pgupdn>;
@@ -967,10 +1047,10 @@
 
         Function {
             bindings = <
-&ctpgup   &kp PG_UP      &mkp MB4  &mkp MB5  &ctpgdn                      &ctpgup   &mkp MB4   &mkp MB5   &none         &ctpgdn
-&kp HOME  &kp PAGE_DOWN  &mkp MB2  &mkp MB1  &kp END  &none      &none    &kp HOME  &mkp MB1   &mkp MB2   &mo 5         &kp END
-&ctrlZ    &ctrlX         &ctrlC    &ctrlV    &none    &none      &none    &none     &kp LSHFT  &kp LCTRL  &kp LEFT_ALT  &none
-&altesc   &saltesc       &none     &none     &none    &none      &ctpgup  &ctpgdn                                       &none
+&ctpgup   &kp PG_UP      &mkp MB4  &mkp MB5  &ctpgdn                       &ctpgup   &mkp MB4   &mkp MB5   &none         &ctpgdn
+&kp HOME  &kp PAGE_DOWN  &mkp MB2  &mkp MB1  &kp END  &none      &none     &kp HOME  &mkp MB1   &mkp MB2   &mo 5         &kp END
+&ctrlZ    &ctrlX         &ctrlC    &ctrlV    &none    &none      &none     &none     &kp LSHFT  &kp LCTRL  &kp LEFT_ALT  &none
+&altesc   &saltesc       &none     &none     &none    &none      &saltesc  &altesc                                       &none
             >;
 
             sensor-bindings = <&encoder_msc_down_up>;
