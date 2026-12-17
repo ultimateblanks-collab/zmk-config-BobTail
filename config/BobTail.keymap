@@ -47,9 +47,59 @@
             key-positions = <1 11>;
         };
 
-        pl {
-            bindings = <&pl>;
+        hut {
+            bindings = <&kp EQUAL>;
             key-positions = <14 26>;
+        };
+
+        at {
+            bindings = <&kp LBKT>;
+            key-positions = <13 25>;
+        };
+
+        percent {
+            bindings = <&percent>;
+            key-positions = <4 14>;
+        };
+
+        excla {
+            bindings = <&exc>;
+            key-positions = <11 23>;
+        };
+
+        lalt {
+            bindings = <&kp LEFT_ALT>;
+            key-positions = <11 12>;
+        };
+
+        lctrl {
+            bindings = <&kp LCTRL>;
+            key-positions = <12 13>;
+        };
+
+        dq {
+            bindings = <&dq>;
+            key-positions = <18 19>;
+        };
+
+        sq {
+            bindings = <&sq>;
+            key-positions = <19 20>;
+        };
+
+        semicol {
+            bindings = <&kp SEMI>;
+            key-positions = <19 31>;
+        };
+
+        col {
+            bindings = <&kp APOSTROPHE>;
+            key-positions = <20 32>;
+        };
+
+        anp {
+            bindings = <&anp>;
+            key-positions = <18 30>;
         };
     };
 
@@ -177,20 +227,6 @@
             hold-trigger-on-release;
         };
 
-        comDQANP: comDQANP {
-            compatible = "zmk,behavior-tap-dance";
-            label = "COMDQANP";
-            #binding-cells = <0>;
-            bindings = <&kp COMMA>, <&dq>, <&anp>;
-        };
-
-        periSQ: periSQ {
-            compatible = "zmk,behavior-tap-dance";
-            label = "PERISQ";
-            #binding-cells = <0>;
-            bindings = <&kp PERIOD>, <&sq>;
-        };
-
         slPL: slPL {
             compatible = "zmk,behavior-tap-dance";
             label = "SLPL";
@@ -210,6 +246,14 @@
             label = "ROT_ALTESC";
             #sensor-binding-cells = <0>;
             bindings = <&altesc>, <&saltesc>;
+        };
+
+        caps: caps {
+            compatible = "zmk,behavior-caps-word";
+            label = "CAPS";
+            #binding-cells = <0>;
+            continue-list = <A B C D E F G H I J K L M N O P Q R S T U V W X Y Z N1 N2 N3 N4 N5 N6 N7 N8 N9 N0 INT1>;
+            mods = <(MOD_LSFT)>;
         };
     };
 
@@ -838,20 +882,6 @@
             label = "SHIFTCTRLTAB";
         };
 
-        caps: caps {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings =
-                <&macro_press>,
-                <&kp LSHFT>,
-                <&macro_wait_time 15>,
-                <&kp CAPSLOCK>,
-                <&macro_release>,
-                <&kp CAPSLOCK &kp LSHFT>;
-
-            label = "CAPS";
-        };
-
         ctrlC: ctrlC {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
@@ -925,10 +955,10 @@
 
         MB {
             bindings = <
-&kp LCTRL  &kp LSHFT  &mkp MB4  &mkp MB5  &altesc                    &none      &none             &none           &none       &none
-&kp HOME   &mo 5      &mkp MB2  &mkp MB1  &kp END  &none      &none  &kp GRAVE  &kp INT_MUHENKAN  &kp INT_HENKAN  &caps_word  &sk LSHFT
-&ctrlZ     &ctrlX     &ctrlC    &ctrlV    &none    &none      &none  &none      &none             &none           &none       &none
-&none      &none      &none     &none     &none    &none      &none  &none                                                    &none
+&kp LCTRL  &kp LSHFT  &mkp MB4  &mkp MB5  &altesc                    &none      &none             &none           &none  &none
+&kp HOME   &mo 5      &mkp MB2  &mkp MB1  &kp END  &none      &none  &kp GRAVE  &kp INT_MUHENKAN  &kp INT_HENKAN  &caps  &sk LSHFT
+&ctrlZ     &ctrlX     &ctrlC    &ctrlV    &none    &none      &none  &none      &none             &none           &none  &none
+&none      &none      &none     &none     &none    &none      &none  &none                                               &none
             >;
 
             sensor-bindings = <&rot_altesc>;
