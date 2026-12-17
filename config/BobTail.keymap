@@ -907,10 +907,10 @@
 
         default_layer {
             bindings = <
-&kp Q    &kp W              &kp E                 &kp R              &kp T                                                         &kp Y                &kp U           &kp I           &MOL 6 O       &hiUS
-&kp A    &L_HRM LEFT_ALT S  &L_HRM LCTRL D        &L_HRM LSHFT F     &L_HRM LWIN G        &none           &none                    &R_HRM LWIN H        &R_HRM LSHFT J  &R_HRM LCTRL K  &R_HRM LALT L  &kp P
-&kp Z    &kp X              &kp C                 &kp V              &kp B                &none           &none                    &kp N                &kp M           &comDQANP       &periSQ        &slPL
-&evalue  &none              &THUMB_MO_R 3 ESCAPE  &THUMB_MO_L 2 TAB  &THUMB_MO_L 5 ENTER  &kp DELETE      &THUMB_MO_R 1 BACKSPACE  &THUMB_MO_R 4 SPACE                                                 &carte
+&kp Q    &kp W              &kp E                 &kp R                 &kp T                                                            &kp Y                    &kp U           &kp I           &MOL 5 O       &kp P
+&kp A    &L_HRM LEFT_ALT S  &L_HRM LCTRL D        &L_HRM LSHFT F        &L_HRM LWIN G        &none                  &none                &R_HRM LWIN H            &R_HRM LSHFT J  &R_HRM LCTRL K  &R_HRM LALT L  &hiUS
+&kp Z    &kp X              &kp C                 &kp V                 &kp B                &none                  &none                &kp N                    &kp M           &kp COMMA       &kp PERIOD     &slPL
+&evalue  &none              &THUMB_MO_R 3 ESCAPE  &THUMB_MO_L 4 ESCAPE  &THUMB_MO_L 1 ENTER  &THUMB_MO_L 6 TAB      &THUMB_MO_R 3 ENTER  &THUMB_MO_R 2 BACKSPACE                                                 &carte
             >;
 
             sensor-bindings = <&pgupdn>;
@@ -918,39 +918,37 @@
 
         MB {
             bindings = <
-&altf11  &none   &altF3  &altF4  &none                     &none   &none   &none   &none   &none
-&kp F11  &kp F2  &kp F3  &kp F4  &kp F5  &none      &none  &kp F6  &kp F7  &kp F8  &kp F9  &kp F10
-&kp F12  &none   &none   &none   &none   &none      &none  &none   &none   &none   &none   &none
-&none    &none   &none   &none   &none   &none      &none  &none                           &none
+&saltesc  &none   &mkp MB5  &mkp MB5  &altesc                    &none      &none             &none           &none       &none
+&kp HOME  &mo 0   &mkp MB2  &mkp MB1  &kp END  &none      &none  &kp GRAVE  &kp INT_MUHENKAN  &kp INT_HENKAN  &caps_word  &sk LSHFT
+&ctrlZ    &ctrlX  &ctrlC    &ctrlV    &none    &none      &none  &none      &none             &none           &none       &none
+&none     &none   &none     &none     &none    &none      &none  &none                                                    &none
             >;
         };
 
-        BASIC {
+        ARROW {
             bindings = <
-&none  &none         &ctrlHOME  &shiftHOME      &none                           &SHIFTctrlTAB       &ctpgup         &kp UP_ARROW    &ctpgdn     &ctrlTAB
-&none  &kp LEFT_ALT  &kp LCTRL  &kp LEFT_SHIFT  &kp LWIN  &none      &none      &kp HOME            &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT   &kp END
-&none  &none         &ctrlEND   &shiftEND       &none     &none      &none      &kp K_CONTEXT_MENU  &ctrlPLUS       &wintab         &ctrlMINUS  &kp PRINTSCREEN
-&none  &none         &none      &none           &none     &none      &kp LCTRL  &kp LEFT_ALT                                                    &none
+&kp PAGE_DOWN    &ctpgup         &kp UP_ARROW    &ctpgdn       &kp PG_UP                                &none  &none  &none  &none  &none
+&kp HOME         &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT     &kp END             &none         &none  &none  &none  &none  &none  &none
+&kp PRINTSCREEN  &ctrlMINUS      &wintab         &ctrlPLUS     &kp K_CONTEXT_MENU  &none         &none  &none  &none  &none  &none  &none
+&none            &none           &kp LCTRL       &kp LEFT_ALT  &altesc             &saltesc      &none  &none                       &none
             >;
-
-            sensor-bindings = <&pgupdn>;
         };
 
         SNIPE {
             bindings = <
-&none  &none     &none  &none     &none                    &none  &none      &none      &none         &none
-&none  &mkp MB2  &none  &mkp MB1  &none  &none      &none  &none  &kp LSHFT  &kp LCTRL  &kp LEFT_ALT  &kp LWIN
-&none  &none     &none  &none     &none  &none      &none  &none  &none      &none      &none         &none
-&none  &none     &none  &none     &none  &none      &none  &none                                      &none
+&none  &none  &none     &none     &none                    &none  &none      &none      &none         &none
+&none  &none  &mkp MB2  &mkp MB1  &none  &none      &none  &none  &kp LSHFT  &kp LCTRL  &kp LEFT_ALT  &kp LWIN
+&none  &none  &none     &none     &none  &none      &none  &none  &none      &none      &none         &none
+&none  &none  &none     &none     &none  &none      &none  &none                                      &none
             >;
         };
 
         Num {
             bindings = <
-&plus   &kp MINUS  &aster  &kp SLASH  &eql                         &kp EQUAL  &percent  &none   &none   &none
-&kp N1  &kp N2     &kp N3  &kp N4     &kp N5     &none      &none  &kp N6     &kp N7    &kp N8  &kp N9  &kp N0
-&none   &none      &none   &none      &none      &none      &none  &none      &none     &none   &none   &none
-&none   &none      &none   &kp GRAVE  &sk LSHFT  &caps      &none  &none                                &none
+&none  &none  &none  &none  &none                     &kp INT_YEN     &kp N7        &kp N8        &kp N9        &kp BACKSPACE
+&none  &none  &none  &mo 5  &none  &none      &none   &dollar         &kp NUMBER_4  &kp N5        &kp N9        &kp ENTER
+&none  &none  &none  &none  &none  &none      &none   &kp KP_NUMLOCK  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp TAB
+&none  &none  &none  &none  &none  &none      &kp N0  &kp PERIOD                                                &none
             >;
 
             sensor-bindings = <&encoder_msc_down_up>;
@@ -958,22 +956,20 @@
 
         SYMBOL {
             bindings = <
-&ctpgup   &ctrlW    &mkp MB4  &ctrlT     &ctpgdn                        &kp INTERNATIONAL_3  &kp RBKT  &kp NUHS  &kp LBKT  &kp EQUAL
-&saltesc  &mkp MB2  &none     &mkp MB1   &altesc  &none          &none  &dollar              &l_kakko  &r_kakko  &anp      &kp APOSTROPHE
-&none     &kp HOME  &mkp MB5  &kp END    &none    &none          &none  &us                  &Lmid     &Rmid     &hush     &kp SEMI
-&none     &none     &none     &kp LCTRL  &mo 6    &kp LSHFT      &dq    &sq                                                &pl
+&trans  &trans  &trans  &trans  &trans                      &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
             >;
         };
 
-        Function {
+        FUNCTION {
             bindings = <
-&none      &ctrlW    &kp HOME   &kp END    &ctrlT                        &mkp MB4  &mkp MB1  &mkp MB2  &none  &mkp MB5
-&mkp MCLK  &mkp MB4  &mkp MB2   &mkp MB1   &mkp MB5  &none      &none    &none     &kp HOME  &kp END   &mo 5  &none
-&ctrlZ     &ctrlX    &ctrlC     &ctrlV     &none     &none      &none    &none     &none     &none     &none  &none
-&altesc    &saltesc  &kp LCTRL  &kp LSHFT  &mo 5     &none      &ctpgup  &ctpgdn                              &none
+&none  &none  &none  &none  &none                    &kp PAUSE_BREAK  &kp F7   &kp F8  &kp F9  &kp F10
+&none  &none  &none  &none  &none  &none      &none  &altF4           &kp F4   &kp F5  &kp F6  &kp F12
+&none  &none  &none  &none  &none  &none      &none  &altf11          &kp F11  &kp F2  &kp F3  &altF3
+&none  &none  &none  &none  &none  &none      &none  &none                                     &none
             >;
-
-            sensor-bindings = <&encoder_msc_down_up>;
         };
     };
 };
