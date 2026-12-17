@@ -955,10 +955,10 @@
 
         MB {
             bindings = <
-&kp LCTRL  &kp LSHFT  &mkp MB4  &mkp MB5  &altesc                    &none      &none             &none           &none  &none
-&kp HOME   &mo 5      &mkp MB2  &mkp MB1  &kp END  &none      &none  &kp GRAVE  &kp INT_MUHENKAN  &kp INT_HENKAN  &caps  &sk LSHFT
-&ctrlZ     &ctrlX     &ctrlC    &ctrlV    &none    &none      &none  &none      &none             &none           &none  &none
-&none      &none      &none     &none     &none    &none      &none  &none                                               &none
+&kp LCTRL  &kp LSHFT  &mkp MB4  &mkp MB5  &altesc                          &none      &none             &none           &none  &none
+&kp HOME   &mo 5      &mkp MB2  &mkp MB1  &kp END  &none            &none  &kp GRAVE  &kp INT_MUHENKAN  &kp INT_HENKAN  &caps  &sk LSHFT
+&ctrlZ     &ctrlX     &ctrlC    &ctrlV    &none    &none            &none  &none      &none             &none           &none  &none
+&none      &none      &none     &none     &none    &bootloader      &none  &none                                               &none
             >;
 
             sensor-bindings = <&rot_altesc>;
@@ -966,10 +966,10 @@
 
         ARROW {
             bindings = <
-&kp PAGE_DOWN    &ctpgup         &kp UP_ARROW    &ctpgdn       &kp PG_UP                                &none  &none  &none  &none  &none
-&kp HOME         &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT     &kp END             &none         &none  &none  &none  &none  &none  &none
-&kp PRINTSCREEN  &ctrlMINUS      &wintab         &ctrlPLUS     &kp K_CONTEXT_MENU  &none         &none  &none  &none  &none  &none  &none
-&none            &none           &kp LCTRL       &kp LEFT_ALT  &altesc             &saltesc      &none  &none                       &none
+&kp PAGE_DOWN    &ctpgup         &kp UP_ARROW    &ctpgdn       &kp PG_UP                                      &none  &none  &none  &none  &none
+&kp HOME         &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT     &kp END             &none         &none        &none  &none  &none  &none  &none
+&kp PRINTSCREEN  &ctrlMINUS      &wintab         &ctrlPLUS     &kp K_CONTEXT_MENU  &none         &none        &none  &none  &none  &none  &none
+&none            &none           &kp LCTRL       &kp LEFT_ALT  &altesc             &saltesc      &bootloader  &none                       &none
             >;
         };
 
