@@ -204,6 +204,13 @@
             #binding-cells = <0>;
             bindings = <&kp MINUS>, <&us>;
         };
+
+        rot_altesc: rot_altesc {
+            compatible = "zmk,behavior-sensor-rotate";
+            label = "ROT_ALTESC";
+            #sensor-binding-cells = <0>;
+            bindings = <&altesc>, <&saltesc>;
+        };
     };
 
     macros {
@@ -910,7 +917,7 @@
 &kp Q    &kp W              &kp E                 &kp R                 &kp T                                                            &kp Y                    &kp U           &kp I           &MOL 5 O       &kp P
 &kp A    &L_HRM LEFT_ALT S  &L_HRM LCTRL D        &L_HRM LSHFT F        &L_HRM LWIN G        &none                  &none                &R_HRM LWIN H            &R_HRM LSHFT J  &R_HRM LCTRL K  &R_HRM LALT L  &hiUS
 &kp Z    &kp X              &kp C                 &kp V                 &kp B                &none                  &none                &kp N                    &kp M           &kp COMMA       &kp PERIOD     &slPL
-&evalue  &none              &THUMB_MO_R 3 ESCAPE  &THUMB_MO_L 4 ESCAPE  &THUMB_MO_L 1 ENTER  &THUMB_MO_L 6 TAB      &THUMB_MO_R 3 ENTER  &THUMB_MO_R 2 BACKSPACE                                                 &carte
+&evalue  &none              &THUMB_MO_R 3 ESCAPE  &THUMB_MO_L 4 ESCAPE  &THUMB_MO_L 1 SPACE  &THUMB_MO_L 6 TAB      &THUMB_MO_R 3 ENTER  &THUMB_MO_R 2 BACKSPACE                                                 &carte
             >;
 
             sensor-bindings = <&pgupdn>;
@@ -918,11 +925,13 @@
 
         MB {
             bindings = <
-&saltesc  &none   &mkp MB5  &mkp MB5  &altesc                    &none      &none             &none           &none       &none
-&kp HOME  &mo 0   &mkp MB2  &mkp MB1  &kp END  &none      &none  &kp GRAVE  &kp INT_MUHENKAN  &kp INT_HENKAN  &caps_word  &sk LSHFT
-&ctrlZ    &ctrlX  &ctrlC    &ctrlV    &none    &none      &none  &none      &none             &none           &none       &none
-&none     &none   &none     &none     &none    &none      &none  &none                                                    &none
+&kp LCTRL  &kp LSHFT  &mkp MB4  &mkp MB5  &altesc                    &none      &none             &none           &none       &none
+&kp HOME   &mo 5      &mkp MB2  &mkp MB1  &kp END  &none      &none  &kp GRAVE  &kp INT_MUHENKAN  &kp INT_HENKAN  &caps_word  &sk LSHFT
+&ctrlZ     &ctrlX     &ctrlC    &ctrlV    &none    &none      &none  &none      &none             &none           &none       &none
+&none      &none      &none     &none     &none    &none      &none  &none                                                    &none
             >;
+
+            sensor-bindings = <&rot_altesc>;
         };
 
         ARROW {
@@ -956,10 +965,10 @@
 
         SYMBOL {
             bindings = <
-&trans  &trans  &trans  &trans  &trans                      &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
+&none  &none  &none  &none  &none                    &kp INTERNATIONAL_3  &none   &l_kakko   &r_kakko  &none
+&none  &none  &none  &none  &none  &none      &none  &dollar              &aster  &kp SLASH  &none     &none
+&none  &none  &none  &none  &none  &none      &none  &none                &plus   &kp MINUS  &none     &none
+&none  &none  &none  &none  &none  &none      &none  &none                                             &none
             >;
         };
 
