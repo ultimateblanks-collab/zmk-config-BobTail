@@ -1,0 +1,14 @@
+#include <dt-bindings/zmk/pmw3610_cpi.h>
+
+/ {
+    behaviors {
+        /omit-if-no-ref/ cpi: behavior_pmw3610_cpi {
+            compatible = "zmk,behavior-pmw3610-cpi";
+            #binding-cells = <1>;
+            /* PMW3610 は 200 刻み。範囲は 200〜3200 */
+            cpi-step = <200>;
+            cpi-min = <200>;
+            cpi-max = <3200>;
+        };
+    };
+};

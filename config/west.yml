@@ -14,7 +14,7 @@ manifest:
       import: app/west.yml
     - name: zmk-pmw3610-driver  
       remote: ultimateblanks-collab
-      revision: main
+      revision: claude/runtime-cpi
     - name: zmk-scroll-snap
       remote: ultimateblanks-collab
       revision: v1

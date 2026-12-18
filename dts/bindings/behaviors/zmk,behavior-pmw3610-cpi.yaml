@@ -1,0 +1,19 @@
+description: Increase, decrease or reset the CPI of the PMW3610 trackball sensor at runtime
+
+compatible: "zmk,behavior-pmw3610-cpi"
+
+include: one_param.yaml
+
+properties:
+  cpi-step:
+    type: int
+    default: 200
+    description: CPI change per key press. The PMW3610 only supports multiples of 200.
+  cpi-min:
+    type: int
+    default: 200
+    description: Lowest CPI that can be selected.
+  cpi-max:
+    type: int
+    default: 3200
+    description: Highest CPI that can be selected.
